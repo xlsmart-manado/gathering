@@ -4,7 +4,7 @@ window.GATHERING = {
   tagline: "Bersama, Melaju Tanpa Batas",
   // Format: YYYY-MM-DDTHH:mm:ss+08:00 (WITA).
   // Contoh pengisian, bukan tanggal acara: "2027-01-15T18:30:00+08:00".
-  eventDate: "",
+  eventDate: "2026-12-22T15:00:00+08:00",
   venue: "",
   venueAddress: "",
   mapsUrl: "",
