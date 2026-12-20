@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061331">
+<meta name="description" content="Undangan Gathering XLSMART Manado — Bersama, Melaju Tanpa Batas.">
+<title>Gathering XLSMART Manado</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="script.js" defer></script>
+<script src="rsvp.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="XLSMART Manado — beranda">XLS<span>MART</span><small>MANADO</small></a>
+    <nav aria-label="Navigasi undangan">
+      <a href="#informasi">Informasi</a><a href="#rsvp">Konfirmasi</a><a href="#peserta">Peserta</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero shell" id="home">
+    <div class="hero-copy">
+      <div class="kicker"><i></i> UNDANGAN</div>
+      <h1>GATHERING<span>XLSMART MANADO</span></h1>
+      <p class="tagline" data-config="tagline">Bersama, Melaju Tanpa Batas</p>
+      <p class="lead">Mari hadir dan mempererat kebersamaan dalam momen penuh kehangatan.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#informasi">Lihat Undangan <span aria-hidden="true">↓</span></a>
+        <a class="btn secondary" href="#rsvp">Konfirmasi Kehadiran</a>
+      </div>
+    </div>
+    <div class="hero-art-wrap">
+      <div class="hero-art" role="img" aria-label="Pita tiga dimensi biru, perak dan magenta yang saling terhubung, melambangkan kebersamaan"></div>
+    </div>
+  </section>
+  <section class="section shell" id="informasi">
+    <div class="heading reveal"><span class="kicker"><i></i> INFORMASI ACARA</span><h2>Sampai jumpa di gathering!</h2><p>Catat detail acara berikut dan siapkan waktu untuk berkumpul bersama.</p></div>
+    <div class="details-grid reveal">
+      <article class="detail"><span class="symbol" aria-hidden="true">▦</span><div><h3>Tanggal</h3><p id="event-date" class="value empty">Belum ditentukan</p></div></article>
+      <article class="detail"><span class="symbol clock" aria-hidden="true">◷</span><div><h3>Waktu</h3><p id="event-time" class="value empty">Belum ditentukan</p></div></article>
+      <article class="detail venue"><span class="symbol" aria-hidden="true">⌖</span><div><h3>Lokasi</h3><p id="event-venue" class="value empty">Belum ditentukan</p><p id="event-address" class="address" hidden></p><a id="maps-link" class="simple-link" hidden target="_blank" rel="noopener noreferrer">Lihat di Google Maps ↗</a></div></article>
+    </div>
+    <div class="countdown-card reveal" id="countdown-card">
+      <div><h3>Menuju hari gathering</h3><p id="countdown-status" role="status">Hitung mundur tampil setelah tanggal ditentukan.</p></div>
+      <div class="countdown" aria-label="Hitung mundur">
+        <div><strong id="days">—</strong><span>Hari</span></div><div><strong id="hours">—</strong><span>Jam</span></div><div><strong id="minutes">—</strong><span>Menit</span></div><div><strong id="seconds">—</strong><span>Detik</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell rsvp-section" id="rsvp">
+    <div class="rsvp-card reveal">
+      <div class="rsvp-intro"><span class="kicker"><i></i> KONFIRMASI KEHADIRAN</span><h2>Keberadaan Anda berarti.</h2><p>Mohon konfirmasi kehadiran agar panitia dapat mempersiapkan acara dengan baik.</p><div class="rsvp-mark" aria-hidden="true">✓</div></div>
+      <div class="form-area">
+       <form id="rsvp-form">
+        <label for="guest-name">Nama lengkap</label>
+        <input id="guest-name" name="name" type="text" minlength="2" maxlength="100" placeholder="Masukkan nama Anda" autocomplete="name" required>
+        <p class="form-note">Dengan menekan tombol di bawah, Anda menyetujui bahwa nama Anda akan tampil pada daftar hadir yang dapat dilihat seluruh pengunjung undangan.</p>
+        <button class="btn primary full" id="rsvp-submit" type="submit">Saya Akan Hadir</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <p id="connection-status" class="connection" role="status"></p>
+       </form>
+      </div>
+    </div>
+  </section>
+  <section class="section shell guest-section" id="peserta">
+    <div class="heading">
+      <span class="kicker"><i></i> DAFTAR HADIR</span>
+      <h2>Siapa yang akan hadir?</h2>
+      <p>Daftar tamu yang telah mengonfirmasi kehadiran.</p>
+    </div>
+    <div class="guest-card">
+      <div class="guest-header">
+        <div class="guest-total"><strong id="guest-count">—</strong><span>Peserta akan hadir</span></div>
+        <button id="refresh-guests" class="btn secondary refresh" type="button">Muat ulang ↻</button>
+      </div>
+      <label for="guest-search" class="search-label">Cari nama peserta</label>
+      <input id="guest-search" type="search" placeholder="Cari nama..." autocomplete="off" disabled>
+      <p id="guest-status" class="guest-status" role="status" aria-live="polite">Memuat daftar peserta...</p>
+      <ol id="guest-list" class="guest-list" aria-label="Nama peserta yang akan hadir"></ol>
+    </div>
+  </section>
+</main>
+<footer class="shell footer">
+  <div><a class="brand footer-brand" href="#home">XLS<span>MART</span></a><p>Gathering Cabang Manado</p></div>
+  <a class="simple-link" download="Undangan Gathering XLSMART Manado.png" href="assets/undangan.png">Unduh poster undangan ↓</a>
+</footer>
+<button id="music-toggle" class="music-toggle" type="button" aria-pressed="false" hidden>♫ <span>Putar musik</span></button>
+<audio id="music" loop preload="none"></audio>
+</body>
+</html>
