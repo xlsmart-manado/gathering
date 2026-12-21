@@ -5,9 +5,9 @@ window.GATHERING = {
   // Format: YYYY-MM-DDTHH:mm:ss+08:00 (WITA).
   // Contoh pengisian, bukan tanggal acara: "2027-01-15T18:30:00+08:00".
   eventDate: "2026-12-22T15:00:00+08:00",
-  venue: "",
+  venue: "THE TANG Manado City",
   venueAddress: "",
-  mapsUrl: "",
+  mapsUrl: "https://share.google/gjvUjqohxVKjHg6r8",
   // URL Web App Apps Script (berakhir /exec). Isi setelah setup Google Sheets.
   rsvpApiUrl:
     "https://script.google.com/macros/s/AKfycbx3adIPOQ6qYD6WkvM7NVec_KSnRnHjYJ6ERymFbjXCewvatTXpxSM07M5EcXFHXW5wOg/exec",
