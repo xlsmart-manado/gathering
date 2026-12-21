@@ -6,3 +6,20 @@
 .connection{color:#a8c8ee;padding:9px 11px;margin-top:12px;border:1px solid #4e6c9b;border-radius:8px;font-size:12px;background:#07152c9c}.connection:empty{display:none}.form-status.error,.guest-status.error{color:#ffb6bf}.form-status.success{color:#83eec2}.btn:disabled{opacity:.52;cursor:not-allowed;transform:none;box-shadow:none}.guest-card{border:1px solid #3d5787;border-radius:var(--radius);padding:28px;background:linear-gradient(150deg,#142849,#0e1a37);box-shadow:var(--shadow)}.guest-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid #ffffff18;margin-bottom:20px}.guest-total{display:flex;align-items:center;gap:13px}.guest-total strong{font-size:43px;letter-spacing:-2px;color:#8fe9ff;font-variant-numeric:tabular-nums;line-height:1.1}.guest-total span{color:#dfeaff;font-weight:700;font-size:14px}.refresh{min-height:40px;padding:9px 12px;font-size:12px;white-space:nowrap}.search-label{margin:0 0 7px}.guest-card input[type=search]{width:100%;border:1px solid #3a537e;border-radius:10px;background:#07142e;color:white;padding:12px}.guest-status{font-size:13px;color:var(--muted);margin:13px 0 0}.guest-list{margin:12px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:460px;overflow:auto}.guest-list li{display:flex;gap:12px;align-items:center;padding:13px 12px;background:#0a1834;border:1px solid #324970;border-radius:10px;min-width:0}.guest-list .initial{height:35px;width:35px;flex:0 0 35px;border-radius:50%;display:grid;place-items:center;background:#254477;color:#cbecff;font-weight:850;font-size:13px}.guest-list .guest-name{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:700;font-size:14px}.guest-list .attending{flex-shrink:0;color:#83eec2;font-size:10px;letter-spacing:.2px;background:#164f403d;border:1px solid #3c947963;border-radius:20px;padding:4px 7px}
 @media(max-width:650px){.guest-card{padding:18px}.guest-list{grid-template-columns:1fr}.guest-total strong{font-size:34px}.guest-total span{font-size:12px}.guest-header{gap:9px}.refresh{font-size:11px;padding:9px}.nav nav{gap:11px;font-size:11px}.nav .brand{font-size:21px}}
 @media(max-width:330px){.nav nav{gap:7px;font-size:10px}.nav .brand{font-size:18px}}
+.hero-art-wrap {
+    width: 100%;
+    max-width: 440px;
+    justify-self: center;
+}
+
+.hero-art {
+    aspect-ratio: 4 / 5;
+    background-image: url('assets/undangan.png?v=5');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-art::after {
+    display: none;
+}
